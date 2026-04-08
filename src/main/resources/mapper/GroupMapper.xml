@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.valerie.voteproject.mapper.GroupMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.valerie.voteproject.domain.entity.Group">
+        <id column="GP_ID" property="gpId" />
+        <result column="GROUP_CODE" property="groupCode" />
+        <result column="GROUP_NAME" property="groupName" />
+        <result column="OZ_ID" property="ozId" />
+        <result column="GROUP_TYPE" property="groupType" />
+        <result column="GROUP_STATUS" property="groupStatus" />
+        <result column="IS_DELETE" property="isDelete" />
+        <result column="CREATED_TIME" property="createdTime" />
+        <result column="UPDATED_TIME" property="updatedTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        GP_ID, GROUP_CODE, GROUP_NAME, OZ_ID, GROUP_TYPE, GROUP_STATUS, IS_DELETE, CREATED_TIME, UPDATED_TIME
+    </sql>
+
+</mapper>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.valerie.voteproject.mapper.UserMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.valerie.voteproject.domain.entity.User">
+        <id column="USER_ID" property="userId" />
+        <result column="USER_TYPE" property="userType" />
+        <result column="USER_NAME" property="userName" />
+        <result column="USER_TEL" property="userTel" />
+        <result column="USER_SEX" property="userSex" />
+        <result column="PORTRAIT" property="portrait" />
+        <result column="OPENID" property="openid" />
+        <result column="USER_STATUS" property="userStatus" />
+        <result column="IS_DELETE" property="isDelete" />
+        <result column="USER_ACCOUNT" property="userAccount" />
+        <result column="USER_PASSWORD" property="userPassword" />
+        <result column="EMAIL" property="email" />
+        <result column="ROLE_TYPE" property="roleType" />
+        <result column="ORGANIZATION" property="organization" />
+        <result column="USER_GROUP" property="userGroup" />
+        <result column="WECHAT_NAME" property="wechatName" />
+        <result column="CREATED_TIME" property="createdTime" />
+        <result column="UPDATED_TIME" property="updatedTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        USER_ID, USER_TYPE, USER_NAME, USER_TEL, USER_SEX, PORTRAIT, OPENID, USER_STATUS, IS_DELETE, USER_ACCOUNT, USER_PASSWORD, EMAIL, ROLE_TYPE, ORGANIZATION, USER_GROUP, WECHAT_NAME, CREATED_TIME, UPDATED_TIME
+    </sql>
+
+</mapper>
